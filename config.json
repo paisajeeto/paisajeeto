@@ -57,7 +57,7 @@
    "title": "Flappy Coin",
    "type": "url",
    "url": "games/flappy-coin.html",
-   "challenge": false
+   "challenge": true
   },
   {
    "coinsPerPoint": 1,
@@ -138,7 +138,8 @@
    "subtitle": "Climb hills, mind your fuel",
    "title": "Hill Rider",
    "type": "url",
-   "url": "games/hill-rider.html"
+   "url": "games/hill-rider.html",
+   "challenge": false
   },
   {
    "coinsPerPoint": 1,
