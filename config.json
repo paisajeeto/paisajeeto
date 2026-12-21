@@ -57,7 +57,7 @@
    "title": "Flappy Coin",
    "type": "url",
    "url": "games/flappy-coin.html",
-   "challenge": true
+   "challenge": false
   },
   {
    "coinsPerPoint": 1,
@@ -71,7 +71,7 @@
    "title": "Turbo Racer",
    "type": "url",
    "url": "games/turbo-racer.html",
-   "challenge": true
+   "challenge": false
   },
   {
    "coinsPerPoint": 1,
@@ -97,7 +97,8 @@
    "subtitle": "Whack the devils, dodge the bombs",
    "title": "Devil Tap",
    "type": "url",
-   "url": "games/devil-tap.html"
+   "url": "games/devil-tap.html",
+   "challenge": true
   },
   {
    "coinsPerPoint": 1,
