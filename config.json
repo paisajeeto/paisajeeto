@@ -20,9 +20,9 @@
  },
  "bc": {
   "on": true,
-  "text": "Refer karo or coins redeem karo instantly , 🎊 newyear offer starts today ",
+  "text": "🎊 New Year Offer shuru! Refer karo, coins kamao aur redeem karo. 1000 coins = ₹10 UPI me. Go earn coins and make successful referrals and rate us 5 ✨",
   "title": "Big news",
-  "ver": 7
+  "ver": 8
  },
  "challenge": {
   "enabled": true,
@@ -256,7 +256,7 @@
   "on": true,
   "hour": 8,
   "texts": [
-   "Good morning! 🌞 You have {plays} free plays waiting today — your balance is {coins} coins 🪙"
+   "Good morning! 🌞 New Year Offer chal raha hai — refer karo aur redeem karo, 1000 coins = ₹100 but do 5 referals and earn now. You have {plays} free plays waiting today — your balance is {coins} coins 🪙."
   ],
   "minute": 0
  },
@@ -264,18 +264,18 @@
  "payouts": [
   {
    "method": "UPI",
-   "minCoins": 10000,
+   "minCoins": 1000,
    "note": "10 coins = ₹1. Paid within 72 hours."
   },
   {
    "method": "Paytm Wallet",
-   "minCoins": 10000,
-   "note": "10 coins = ₹1. Paid within 48 hours."
+   "minCoins": 1000,
+   "note": "10 coins = ₹1. Paid within 72 hours."
   },
   {
    "method": "Amazon Gift Card",
-   "minCoins": 10000,
-   "note": "10 coins = ₹1 of gift card value. Paid within 48 hours."
+   "minCoins": 1000,
+   "note": "10 coins = ₹1 of gift card value. Paid within 72 hours."
   }
  ],
  "referral": {
