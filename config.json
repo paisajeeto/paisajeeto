@@ -20,9 +20,9 @@
  },
  "bc": {
   "on": false,
-  "text": "",
+  "text": "Refer karo or redeem or coins redeem karo in 48 hours instantly , 🎊 newyear offer starts today ",
   "title": "Big news",
-  "ver": 3
+  "ver": 4
  },
  "challenge": {
   "enabled": true,
@@ -264,17 +264,17 @@
  "payouts": [
   {
    "method": "UPI",
-   "minCoins": 1000,
-   "note": "100 coins = ₹1. Paid within 48 hours."
+   "minCoins": 10000,
+   "note": "100 coins = ₹1. Paid within 72 hours."
   },
   {
    "method": "Paytm Wallet",
-   "minCoins": 1000,
+   "minCoins": 10000,
    "note": "100 coins = ₹1. Paid within 48 hours."
   },
   {
    "method": "Amazon Gift Card",
-   "minCoins": 1000,
+   "minCoins": 10000,
    "note": "100 coins = ₹1 of gift card value. Paid within 48 hours."
   }
  ],
@@ -328,8 +328,8 @@
   }
  ],
  "terms": [
-  "Fixed rate: **100 coins = ₹1**.",
-  "Minimum redemption is **1,000 coins (₹10)**.",
+  "Fixed rate: **10 coins = ₹1**.",
+  "Minimum redemption is **100000 coins (₹1000)**.",
   "Redemption unlocks after **one successful referral** — a friend who joined with your referral code and has played for **48 hours**.",
   "Payout requests are **reviewed and paid within 48 hours**.",
   "**One account per device.** Creating multiple accounts to farm bonuses can void a payout.",
