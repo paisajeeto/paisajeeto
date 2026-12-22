@@ -317,14 +317,6 @@
    "title": "Daily check-in",
    "type": "checkin",
    "url": ""
-  },
-  {
-   "coins": 5,
-   "icon": "▶️",
-   "id": "ad1",
-   "title": "Watch a short video",
-   "type": "ad",
-   "url": ""
   }
  ],
  "terms": [
