@@ -19,10 +19,10 @@
   "text": "CHRISTMAS 🎄 🎁 week bonus - double coins on Every game 🎯"
  },
  "bc": {
-  "on": false,
+  "on": true,
   "text": "Refer karo or redeem or coins redeem karo in 48 hours instantly , 🎊 newyear offer starts today ",
   "title": "Big news",
-  "ver": 4
+  "ver": 5
  },
  "challenge": {
   "enabled": true,
