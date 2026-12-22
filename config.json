@@ -265,17 +265,17 @@
   {
    "method": "UPI",
    "minCoins": 10000,
-   "note": "100 coins = ₹1. Paid within 72 hours."
+   "note": "10 coins = ₹1. Paid within 72 hours."
   },
   {
    "method": "Paytm Wallet",
    "minCoins": 10000,
-   "note": "100 coins = ₹1. Paid within 48 hours."
+   "note": "10 coins = ₹1. Paid within 48 hours."
   },
   {
    "method": "Amazon Gift Card",
    "minCoins": 10000,
-   "note": "100 coins = ₹1 of gift card value. Paid within 48 hours."
+   "note": "10 coins = ₹1 of gift card value. Paid within 48 hours."
   }
  ],
  "referral": {
