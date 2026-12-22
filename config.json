@@ -20,9 +20,9 @@
  },
  "bc": {
   "on": true,
-  "text": "🎊 New Year Offer shuru! Refer karo, coins kamao aur redeem karo. 1000 coins = ₹10 UPI me. Go earn coins and make successful referrals and rate us 5 ✨",
+  "text": "🎊 New Year Offer shuru! Refer karo, coins kamao aur redeem karo. 1000 coins = ₹10 UPI me. Go earn coins and make successful referrals and rate us ",
   "title": "Big news",
-  "ver": 8
+  "ver": 9
  },
  "challenge": {
   "enabled": true,
@@ -297,13 +297,13 @@
  "sponsorSecs": 6,
  "sponsors": [
   {
-   "company": "Demensh",
-   "title": "",
-   "text": "Underwear 🩳🩲",
-   "btn": "Open",
-   "link": "https://",
+   "company": "PaisaJeeto",
+   "title": "Rate Us on Play Store ⭐✨⭐✨⭐",
+   "text": "हमे playstore पर रेट करे ✨⭐✨⭐✨Rate us  ☺️ on playstore , good ratings will help us grow together ✨😉 ",
+   "btn": "Rate us now 😉",
+   "link": "https://play.google.com/store/apps/details?id=com.paisajeeto.app",
    "img": "",
-   "on": false
+   "on": true
   }
  ],
  "supportEmail": "paisajeeto3@gmail.com",
