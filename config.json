@@ -273,7 +273,7 @@
   {
    "method": "Payoneer",
    "minCoins": 1000,
-   "disabled": true,
+   "disabled": false,
    "note": "Coming soon"
   }
  ],
