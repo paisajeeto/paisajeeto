@@ -385,7 +385,7 @@
     "color": "#d81b60"
    }
   ],
-  "extraSpinGames": 3,
+  "extraSpinGames": 9,
   "extraSpinMaxPerDay": 0,
   "extraSpinStreakDays": 7,
   "spinMode": "chance",
