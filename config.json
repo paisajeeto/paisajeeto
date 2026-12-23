@@ -2,7 +2,18 @@
  "ads": {
   "gapMinutes": 0,
   "banner": true,
-  "clickLimit": 10
+  "clickLimit": 10,
+  "interstitialOn": true,
+  "placements": {
+   "appOpen": true,
+   "tab": true,
+   "gameEnd": true,
+   "playAgain": true,
+   "challengeEnd": true,
+   "homeReturn": true
+  },
+  "minGapSeconds": 35,
+  "sessionCap": 15
  },
  "appName": "PaisaJeeto",
  "appTagline": "Sab Khelo, Sab Jeeto",
@@ -15,20 +26,22 @@
   "mode": "moneyRain"
  },
  "banner": {
-  "on": true,
+  "on": false,
   "text": "CHRISTMAS 🎄 🎁 week bonus - double coins on Every game 🎯"
  },
  "bc": {
-  "on": true,
+  "on": false,
   "text": "🎊 New Year Offer shuru! Refer karo, coins kamao aur redeem karo. 1000 coins = ₹10 UPI me. Go earn coins and make successful referrals and rate us ",
   "title": "Big news",
   "ver": 9
  },
  "challenge": {
   "enabled": true,
-  "freePerDay": 1,
-  "subtitle": "1 free try per game daily. Win to earn coins — come back tomorrow or watch an ad to try again.",
-  "title": "🏆 PAISAJEETO — Sab Khelo, Sab Jeeto Challenge"
+  "subtitle": "",
+  "title": "🏆 PAISAJEETO — Sab Khelo, Sab Jeeto Challenge",
+  "chancesPerDay": 3,
+  "coinMultiplier": 2,
+  "coinCapPerPlay": 100
  },
  "dailyQuest": {
   "bonusCoins": 50,
@@ -42,17 +55,16 @@
   "enabled": true,
   "messagingSenderId": "447673953192",
   "projectId": "paisajeeto-75459",
-  "storageBucket": "paisajeeto-75459.firebasestorage.app"
+  "storageBucket": "paisajeeto-75459.firebasestorage.app",
+  "functionsEnabled": false
  },
  "games": [
   {
    "coinsPerPoint": 1,
-   "dailyCap": 1000,
    "enabled": true,
    "icon": "🪙",
    "id": "flappy-coin",
    "maxCoinsPerPlay": 50,
-   "playsPerDay": 3,
    "subtitle": "Tap to flap, dodge the pipes",
    "title": "Flappy Coin",
    "type": "url",
@@ -61,12 +73,10 @@
   },
   {
    "coinsPerPoint": 1,
-   "dailyCap": 1000,
    "enabled": true,
    "icon": "🏎️",
    "id": "turbo-racer",
    "maxCoinsPerPlay": 50,
-   "playsPerDay": 3,
    "subtitle": "Dodge traffic, grab coins, near-miss bonus",
    "title": "Turbo Racer",
    "type": "url",
@@ -75,12 +85,10 @@
   },
   {
    "coinsPerPoint": 1,
-   "dailyCap": 1000,
    "enabled": true,
    "icon": "🎯",
    "id": "bottle-shootout",
    "maxCoinsPerPlay": 50,
-   "playsPerDay": 3,
    "subtitle": "Aim the scope, smash every bottle",
    "title": "Bottle Shootout",
    "type": "url",
@@ -88,12 +96,10 @@
   },
   {
    "coinsPerPoint": 1,
-   "dailyCap": 1000,
    "enabled": true,
    "icon": "😈",
    "id": "devil-tap",
    "maxCoinsPerPlay": 50,
-   "playsPerDay": 3,
    "subtitle": "Whack the devils, dodge the bombs",
    "title": "Devil Tap",
    "type": "url",
@@ -102,12 +108,10 @@
   },
   {
    "coinsPerPoint": 1,
-   "dailyCap": 1000,
    "enabled": true,
    "icon": "⚽",
    "id": "head-ball",
    "maxCoinsPerPlay": 50,
-   "playsPerDay": 3,
    "subtitle": "Keep the ball up with your head — how long can you last?",
    "title": "Head Ball",
    "type": "url",
@@ -116,12 +120,10 @@
   {
    "challenge": true,
    "coinsPerPoint": 1,
-   "dailyCap": 1000,
    "enabled": true,
    "icon": "🪟",
    "id": "glass-smash",
    "maxCoinsPerPlay": 50,
-   "playsPerDay": 3,
    "subtitle": "Shatter panes in the green zone",
    "title": "Glass Smash",
    "type": "url",
@@ -129,12 +131,10 @@
   },
   {
    "coinsPerPoint": 1,
-   "dailyCap": 1000,
    "enabled": true,
    "icon": "🚜",
    "id": "hill-rider",
    "maxCoinsPerPlay": 50,
-   "playsPerDay": 3,
    "subtitle": "Climb hills, mind your fuel",
    "title": "Hill Rider",
    "type": "url",
@@ -143,12 +143,10 @@
   },
   {
    "coinsPerPoint": 1,
-   "dailyCap": 1000,
    "enabled": true,
    "icon": "🚗",
    "id": "road-jump",
    "maxCoinsPerPlay": 50,
-   "playsPerDay": 3,
    "subtitle": "Tap to jump the broken bridges",
    "title": "Road Jump",
    "type": "url",
@@ -156,12 +154,10 @@
   },
   {
    "coinsPerPoint": 1,
-   "dailyCap": 1000,
    "enabled": true,
    "icon": "🦸",
    "id": "hero-jump",
    "maxCoinsPerPlay": 50,
-   "playsPerDay": 3,
    "subtitle": "Leap the rooftops, grab the coins",
    "title": "Hero Jump",
    "type": "url",
@@ -169,12 +165,10 @@
   },
   {
    "coinsPerPoint": 1,
-   "dailyCap": 1000,
    "enabled": true,
    "icon": "🔵",
    "id": "dot-connect",
    "maxCoinsPerPlay": 50,
-   "playsPerDay": 1,
    "subtitle": "Join the colours, fill the grid",
    "title": "Dot Connect",
    "type": "url",
@@ -182,12 +176,10 @@
   },
   {
    "coinsPerPoint": 1,
-   "dailyCap": 1000,
    "enabled": true,
    "icon": "🧩",
    "id": "slide-puzzle",
    "maxCoinsPerPlay": 50,
-   "playsPerDay": 1,
    "subtitle": "Slide tiles to rebuild the picture",
    "title": "Slide Puzzle",
    "type": "url",
@@ -196,12 +188,10 @@
   {
    "challenge": true,
    "coinsPerPoint": 1,
-   "dailyCap": 1000,
    "enabled": true,
    "icon": "👻",
    "id": "ghost-launch",
    "maxCoinsPerPlay": 50,
-   "playsPerDay": 3,
    "subtitle": "Slingshot the ghost into the targets",
    "title": "Ghost Launch",
    "type": "url",
@@ -210,12 +200,10 @@
   {
    "challenge": true,
    "coinsPerPoint": 1,
-   "dailyCap": 1000,
    "enabled": true,
    "icon": "🟠",
    "id": "bag-toss",
    "maxCoinsPerPlay": 50,
-   "playsPerDay": 3,
    "subtitle": "Toss the bag into the hole",
    "title": "Bag Toss",
    "type": "url",
@@ -224,12 +212,10 @@
   {
    "challenge": true,
    "coinsPerPoint": 1,
-   "dailyCap": 1000,
    "enabled": true,
    "icon": "🧪",
    "id": "potion-fill",
    "maxCoinsPerPlay": 50,
-   "playsPerDay": 3,
    "subtitle": "Fill the flask right to the line",
    "title": "Potion Fill",
    "type": "url",
@@ -238,12 +224,10 @@
   {
    "challenge": true,
    "coinsPerPoint": 1,
-   "dailyCap": 1000,
    "enabled": true,
    "icon": "🍪",
    "id": "cookie-cut",
    "maxCoinsPerPlay": 50,
-   "playsPerDay": 3,
    "subtitle": "Trace the shape before it cracks",
    "title": "Cookie Cut",
    "type": "url",
@@ -256,26 +240,39 @@
   "on": true,
   "hour": 8,
   "texts": [
-   "Good morning! 🌞 New Year Offer chal raha hai — refer karo aur redeem karo, 1000 coins = ₹100 but do 5 referals and earn now. You have {plays} free plays waiting today — your balance is {coins} coins 🪙."
+   "Good morning! 🌞 New Year Offer chal raha hai — refer karo aur redeem karo, 1000 coins = ₹10 but do 1 valid  referal and earn now. You have {plays} free plays waiting today — your balance is {coins} coins 🪙."
   ],
-  "minute": 0
+  "minute": 0,
+  "templates": {}
  },
  "payoutFormUrl": "",
  "payouts": [
   {
    "method": "UPI",
    "minCoins": 1000,
-   "note": "10 coins = ₹1. Paid within 72 hours."
+   "note": "100 coins = ₹1. Paid within 48 hours."
   },
   {
    "method": "Paytm Wallet",
    "minCoins": 1000,
-   "note": "10 coins = ₹1. Paid within 72 hours."
+   "note": "100 coins = ₹1. Paid within 72 hours."
   },
   {
    "method": "Amazon Gift Card",
    "minCoins": 1000,
-   "note": "10 coins = ₹1 of gift card value. Paid within 72 hours."
+   "note": "100 coins = ₹1 of gift card value. Paid within 72 hours."
+  },
+  {
+   "method": "PayPal",
+   "minCoins": 1000,
+   "disabled": true,
+   "note": "Coming soon "
+  },
+  {
+   "method": "Payoneer",
+   "minCoins": 1000,
+   "disabled": true,
+   "note": "Coming soon — manual payout, not live yet."
   }
  ],
  "referral": {
@@ -303,7 +300,7 @@
    "btn": "Rate us now 😉",
    "link": "https://play.google.com/store/apps/details?id=com.paisajeeto.app",
    "img": "",
-   "on": true
+   "on": false
   }
  ],
  "supportEmail": "paisajeeto3@gmail.com",
@@ -320,8 +317,8 @@
   }
  ],
  "terms": [
-  "Fixed rate: **10 coins = ₹1**.",
-  "Minimum redemption is **100000 coins (₹1000)**.",
+  "Fixed rate: **100 coins = ₹1**.",
+  "Minimum redemption is **1000 coins (₹10)**.",
   "Redemption unlocks after **one successful referral** — a friend who joined with your referral code and has played for **48 hours**.",
   "Payout requests are **reviewed and paid within 48 hours**.",
   "**One account per device.** Creating multiple accounts to farm bonuses can void a payout.",
@@ -330,55 +327,67 @@
  ],
  "wallet": {
   "coinsPerRupee": 100,
-  "dailyBonusCoins": 25
+  "dailyBonusCoins": 25,
+  "dailyCoinLimit": 0
  },
  "wheel": {
-  "extraSpinPerAd": true,
+  "extraSpinPerAd": false,
   "freeSpinsPerDay": 3,
   "segments": [
    {
-    "coins": 5,
-    "color": "#f39c12",
     "label": "5",
-    "weight": 15
+    "coins": 5,
+    "weight": 5,
+    "color": "#f39c12"
    },
    {
-    "coins": 10,
-    "color": "#e74c3c",
     "label": "10",
-    "weight": 26
+    "coins": 10,
+    "weight": 13,
+    "color": "#e74c3c"
    },
    {
-    "coins": 0,
-    "color": "#7f8c8d",
-    "label": "0",
-    "weight": 20
+    "label": "5",
+    "coins": 5,
+    "weight": 5,
+    "color": "#16a085"
    },
    {
-    "coins": 20,
-    "color": "#27ae60",
     "label": "20",
-    "weight": 15
+    "coins": 20,
+    "weight": 15,
+    "color": "#27ae60"
    },
    {
-    "coins": 15,
-    "color": "#2980b9",
     "label": "15",
-    "weight": 13
+    "coins": 15,
+    "weight": 13,
+    "color": "#2980b9"
    },
    {
-    "coins": 50,
-    "color": "#8e44ad",
     "label": "50",
-    "weight": 8
+    "coins": 50,
+    "weight": 8,
+    "color": "#8e44ad"
    },
    {
-    "coins": 100,
-    "color": "#f1c40f",
-    "label": "100",
-    "weight": 3
+    "label": "5",
+    "coins": 5,
+    "weight": 5,
+    "color": "#e67e22"
+   },
+   {
+    "label": "10",
+    "coins": 10,
+    "weight": 13,
+    "color": "#d81b60"
    }
-  ]
+  ],
+  "extraSpinGames": 3,
+  "extraSpinMaxPerDay": 0,
+  "extraSpinStreakDays": 7,
+  "spinMode": "chance",
+  "fixedCoins": 10
  },
  "levels": {
   "dot-connect": [
@@ -568,5 +577,121 @@
     "zone": 0.04
    }
   ]
+ },
+ "websiteSlot": {
+  "enabled": false,
+  "on": false,
+  "title": "",
+  "text": "",
+  "url": "",
+  "image": "",
+  "btn": "Open",
+  "company": ""
+ },
+ "layout": {
+  "sections": [
+   {
+    "id": "banner",
+    "visible": true,
+    "order": 0
+   },
+   {
+    "id": "bonus",
+    "visible": true,
+    "order": 1
+   },
+   {
+    "id": "spin",
+    "visible": true,
+    "order": 2
+   },
+   {
+    "id": "streak",
+    "visible": true,
+    "order": 3
+   },
+   {
+    "id": "dailyTask",
+    "visible": true,
+    "order": 4
+   },
+   {
+    "id": "challenge",
+    "visible": true,
+    "order": 5
+   },
+   {
+    "id": "games",
+    "visible": true,
+    "order": 6
+   },
+   {
+    "id": "sponsor",
+    "visible": false,
+    "order": 7
+   },
+   {
+    "id": "earnMore",
+    "visible": true,
+    "order": 8
+   },
+   {
+    "id": "offers",
+    "visible": true,
+    "order": 9
+   },
+   {
+    "id": "rateUs",
+    "visible": false,
+    "order": 10
+   },
+   {
+    "id": "bannerCards",
+    "visible": true,
+    "order": 11
+   }
+  ]
+ },
+ "retryKeys": {
+  "gamesPerKey": 3,
+  "maxKeysPerDay": 0
+ },
+ "funnel": {
+  "featuredCount": 3,
+  "varietyGames": 5,
+  "varietyBonus": 50
+ },
+ "spinMode": "chance",
+ "fixedCoins": 10,
+ "offers": [],
+ "rateUs": {
+  "on": true,
+  "text": "Enjoying PaisaJeeto? Tell us on Google Play.",
+  "url": ""
+ },
+ "update": {
+  "latestVersionCode": 4,
+  "force": false,
+  "title": "Update available",
+  "text": "A new version of PaisaJeeto is ready.",
+  "url": ""
+ },
+ "mediation": {
+  "meta": {
+   "on": false,
+   "placementId": ""
+  },
+  "applovin": {
+   "on": false,
+   "sdkKey": "",
+   "interstitialId": "",
+   "bannerId": ""
+  },
+  "unity": {
+   "on": false,
+   "gameId": "",
+   "interstitialId": "",
+   "bannerId": ""
+  }
  }
 }
