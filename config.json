@@ -256,18 +256,18 @@
    "method": "Paytm Wallet",
    "minCoins": 1000,
    "note": "Coming soon.",
-   "disabled": true
+   "disabled": false
   },
   {
    "method": "Amazon Gift Card",
    "minCoins": 1000,
    "note": "Comin soon",
-   "disabled": true
+   "disabled": false
   },
   {
    "method": "PayPal",
    "minCoins": 1000,
-   "disabled": true,
+   "disabled": false,
    "note": "Coming soon "
   },
   {
