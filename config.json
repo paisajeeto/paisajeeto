@@ -255,12 +255,14 @@
   {
    "method": "Paytm Wallet",
    "minCoins": 1000,
-   "note": "100 coins = ₹1. Paid within 72 hours."
+   "note": "Coming soon.",
+   "disabled": true
   },
   {
    "method": "Amazon Gift Card",
    "minCoins": 1000,
-   "note": "100 coins = ₹1 of gift card value. Paid within 72 hours."
+   "note": "Comin soon",
+   "disabled": true
   },
   {
    "method": "PayPal",
@@ -272,7 +274,7 @@
    "method": "Payoneer",
    "minCoins": 1000,
    "disabled": true,
-   "note": "Coming soon — manual payout, not live yet."
+   "note": "Coming soon"
   }
  ],
  "referral": {
