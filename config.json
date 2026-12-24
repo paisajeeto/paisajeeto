@@ -14,7 +14,7 @@
   },
   "minGapSeconds": 35,
   "sessionCap": 15,
-  "network": "unity"
+  "network": "vungle"
  },
  "appName": "PaisaJeeto",
  "appTagline": "Sab Khelo, Sab Jeeto",
@@ -742,13 +742,13 @@
    "on": false
   },
   "unity": {
-   "on": true,
+   "on": false,
    "gameId": "800554880",
    "interstitialId": "Interstitial_Android",
    "bannerId": "Banner_Android"
   },
   "vungle": {
-   "on": false,
+   "on": true,
    "appId": "6b2cce1d94ad7c1e99d41471",
    "interstitialId": "DEFAULT-7731123",
    "bannerId": "BANNER_VUNGLE-2088648"
