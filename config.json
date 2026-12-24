@@ -712,12 +712,12 @@
     "order": 8
    },
    {
-    "id": "offers",
+    "id": "rateUs",
     "visible": true,
     "order": 9
    },
    {
-    "id": "rateUs",
+    "id": "offers",
     "visible": true,
     "order": 10
    },
