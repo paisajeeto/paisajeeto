@@ -744,8 +744,8 @@
   "unity": {
    "on": true,
    "gameId": "800554880",
-   "interstitialId": "Interstitial_Android",
-   "bannerId": "Banner_Android"
+   "interstitialId": "BP_Interstitial_Android",
+   "bannerId": "BP_Banner_Android"
   },
   "vungle": {
    "on": false,
