@@ -14,7 +14,7 @@
   },
   "minGapSeconds": 35,
   "sessionCap": 15,
-  "network": "levelplay"
+  "network": "admob"
  },
  "appName": "PaisaJeeto",
  "appTagline": "Sab Khelo, Sab Jeeto",
