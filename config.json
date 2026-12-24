@@ -34,7 +34,7 @@
   "on": true,
   "text": "🎊 New Year Offer shuru! Refer karo, coins kamao aur redeem karo. 1000 coins = ₹100 UPI me. Go earn coins 1000 coins = 1$  and do  successful referrals and rate us ✨✨✨✨✨",
   "title": "Big news",
-  "ver": 10
+  "ver": 11
  },
  "challenge": {
   "enabled": true,
@@ -340,9 +340,9 @@
   }
  ],
  "terms": [
-  "Fixed rate: **100 coins = ₹1**.",
-  "Minimum redemption is **1000 coins (₹10)**.",
-  "Redemption unlocks after **one successful referral** — a friend who joined with your referral code and has played for **48 hours**.",
+  "Fixed rate: **10 coins = ₹1**.",
+  "Minimum redemption is **1000 coins (₹100)**.",
+  "Redemption unlocks after minimum  **one successful referral** — a friend who joined with your referral code and has played for **48 hours**.",
   "Payout requests are **reviewed and paid within 48 hours**.",
   "**One account per device.** Creating multiple accounts to farm bonuses can void a payout.",
   "You must be **18 or older** to redeem.",
@@ -707,12 +707,12 @@
     "order": 7
    },
    {
-    "id": "earnMore",
+    "id": "rateUs",
     "visible": true,
     "order": 8
    },
    {
-    "id": "rateUs",
+    "id": "earnMore",
     "visible": true,
     "order": 9
    },
