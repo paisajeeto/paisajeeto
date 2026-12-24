@@ -13,7 +13,7 @@
    "homeReturn": true
   },
   "minGapSeconds": 35,
-  "sessionCap": 15,
+  "sessionCap": 30,
   "network": "admob"
  },
  "appName": "PaisaJeeto",
@@ -27,14 +27,14 @@
   "mode": "moneyRain"
  },
  "banner": {
-  "on": false,
+  "on": true,
   "text": "CHRISTMAS 🎄 🎁 week bonus - double coins on Every game 🎯"
  },
  "bc": {
-  "on": false,
-  "text": "🎊 New Year Offer shuru! Refer karo, coins kamao aur redeem karo. 1000 coins = ₹10 UPI me. Go earn coins and make successful referrals and rate us ",
+  "on": true,
+  "text": "🎊 New Year Offer shuru! Refer karo, coins kamao aur redeem karo. 1000 coins = ₹100 UPI me. Go earn coins 1000 coins = 1$  and do  successful referrals and rate us ✨✨✨✨✨",
   "title": "Big news",
-  "ver": 9
+  "ver": 10
  },
  "challenge": {
   "enabled": true,
@@ -119,7 +119,7 @@
    "url": "games/head-ball.html"
   },
   {
-   "challenge": true,
+   "challenge": false,
    "coinsPerPoint": 1,
    "enabled": true,
    "icon": "🪟",
@@ -140,7 +140,7 @@
    "title": "Hill Rider",
    "type": "url",
    "url": "games/hill-rider.html",
-   "challenge": false
+   "challenge": true
   },
   {
    "coinsPerPoint": 1,
@@ -241,35 +241,55 @@
   "on": true,
   "hour": 8,
   "texts": [
-   "Good morning! 🌞 New Year Offer chal raha hai — refer karo aur redeem karo, 1000 coins = ₹10 but do 1 valid  referal and earn now. You have {plays} free plays waiting today — your balance is {coins} coins 🪙."
+   "Good morning! 🌞 New Year Offer chal raha hai — refer karo aur redeem karo, 1000 coins = ₹100  but do 3 valid  referal and earn now. You have {plays} free plays waiting today — your balance is {coins} coins 🪙."
   ],
   "minute": 0,
-  "templates": {}
+  "templates": {
+   "en": "Good morning! 🌞 New Year Offer is live — refer and redeem, 1000 coins = $1. Only 3 successful referrals needed. You have {plays} free plays waiting today — your balance is {coins} coins 🪙.",
+   "hi": "Good morning! 🌞 New Year Offer chal raha hai — refer karo aur redeem karo, 1000 coins = $1. Sirf 3 successful referrals chahiye. Aaj aapke {plays} free plays baki hain — aapka balance {coins} coins hai 🪙.",
+   "es": "¡Buenos días! 🌞 La oferta de Año Nuevo está activa: invita y canjea, 1000 monedas = $1. Solo necesitas 3 invitaciones exitosas. Hoy te quedan {plays} partidas gratis y tu saldo es de {coins} monedas 🪙.",
+   "ms": "Selamat pagi! 🌞 Tawaran Tahun Baharu sedang berlangsung — jemput rakan dan tebus, 1000 syiling = $1. Hanya 3 jemputan berjaya diperlukan. Anda mempunyai {plays} permainan percuma hari ini — baki anda ialah {coins} syiling 🪙.",
+   "fil": "Magandang umaga! 🌞 Naka-live ang New Year Offer — mag-refer at mag-redeem, 1000 coins = $1. Tatlong matagumpay na referral lang ang kailangan. May {plays} libreng laro ka ngayon — ang balanse mo ay {coins} coins 🪙.",
+   "ar": "صباح الخير! 🌞 عرض السنة الجديدة متاح الآن — ادعُ أصدقاءك واستبدل، 1000 عملة = $1. تحتاج إلى 3 دعوات ناجحة فقط. لديك {plays} محاولات مجانية اليوم — رصيدك {coins} عملة 🪙.",
+   "pt": "Bom dia! 🌞 A oferta de Ano Novo está ativa — indique e resgate, 1000 moedas = $1. São necessárias apenas 3 indicações bem-sucedidas. Você tem {plays} jogadas grátis hoje — seu saldo é de {coins} moedas 🪙.",
+   "id": "Selamat pagi! 🌞 Promo Tahun Baru sedang berlangsung — ajak teman dan tukarkan, 1000 koin = $1. Hanya perlu 3 ajakan berhasil. Kamu punya {plays} permainan gratis hari ini — saldomu {coins} koin 🪙.",
+   "th": "สวัสดีตอนเช้า! 🌞 โปรโมชันปีใหม่เริ่มแล้ว — ชวนเพื่อนและแลกเหรียญ 1000 เหรียญ = $1 ต้องชวนสำเร็จ 3 คน วันนี้คุณมีเกมฟรี {plays} เกม — ยอดของคุณคือ {coins} เหรียญ 🪙",
+   "vi": "Chào buổi sáng! 🌞 Ưu đãi Năm Mới đang diễn ra — giới thiệu và đổi thưởng, 1000 xu = $1. Chỉ cần 3 lượt giới thiệu thành công. Hôm nay bạn còn {plays} lượt chơi miễn phí — số dư của bạn là {coins} xu 🪙.",
+   "tr": "Günaydın! 🌞 Yeni Yıl fırsatı başladı — davet et ve bozdur, 1000 jeton = $1. Sadece 3 başarılı davet yeterli. Bugün {plays} ücretsiz oyunun var — bakiyen {coins} jeton 🪙.",
+   "sr": "Добро јутро! 🌞 Новогодишња понуда је активна — позови пријатеље и замени, 1000 новчића = $1. Потребне су само 3 успешне препоруке. Данас имаш {plays} бесплатних игара — стање ти је {coins} новчића 🪙.",
+   "bs": "Dobro jutro! 🌞 Novogodišnja ponuda je aktivna — pozovi prijatelje i zamijeni, 1000 novčića = $1. Potrebne su samo 3 uspješne preporuke. Danas imaš {plays} besplatnih igara — stanje ti je {coins} novčića 🪙.",
+   "sq": "Mirëmëngjes! 🌞 Oferta e Vitit të Ri është aktive — fto miq dhe shkëmbe, 1000 monedha = $1. Nevojiten vetëm 3 ftesa të suksesshme. Sot ke {plays} lojëra falas — bilanci yt është {coins} monedha 🪙.",
+   "mk": "Добро утро! 🌞 Новогодишната понуда е активна — покани пријатели и замени, 1000 монети = $1. Потребни се само 3 успешни препораки. Денес имаш {plays} бесплатни игри — салдото ти е {coins} монети 🪙.",
+   "uk": "Доброго ранку! 🌞 Новорічна пропозиція активна — запрошуй друзів і обмінюй, 1000 монет = $1. Потрібні лише 3 успішні запрошення. Сьогодні у тебе {plays} безкоштовних ігор — твій баланс {coins} монет 🪙.",
+   "ka": "დილა მშვიდობისა! 🌞 საახალწლო შეთავაზება აქტიურია — მოიწვიე მეგობრები და გადაცვალე, 1000 მონეტა = $1. საჭიროა მხოლოდ 3 წარმატებული მოწვევა. დღეს გაქვს {plays} უფასო თამაში — შენი ბალანსია {coins} მონეტა 🪙.",
+   "hy": "Բարի լույս! 🌞 Ամանորյա առաջարկը գործում է — հրավիրիր ընկերներիդ և փոխանակիր, 1000 մետաղադրամ = $1։ Պետք է միայն 3 հաջող հրավեր։ Այսօր ունես {plays} անվճար խաղ — մնացորդդ {coins} մետաղադրամ է 🪙։",
+   "az": "Sabahınız xeyir! 🌞 Yeni il təklifi aktivdir — dostlarını dəvət et və dəyiş, 1000 sikkə = $1. Yalnız 3 uğurlu dəvət lazımdır. Bu gün {plays} pulsuz oyunun var — balansın {coins} sikkədir 🪙."
+  }
  },
  "payoutFormUrl": "",
  "payouts": [
   {
    "method": "UPI",
    "minCoins": 1000,
-   "note": "100 coins = ₹1 .Paid within 48 hours."
+   "note": "1000 coins = ₹100/1$.Paid within 48 hours."
   },
   {
    "method": "Paytm Wallet",
    "minCoins": 1000,
-   "note": "100 coins = ₹1. Paid within 48 hours.",
+   "note": "1000 coins = ₹100/1$ .Paid within 48 hours.",
    "disabled": false
   },
   {
    "method": "Amazon Gift Card",
    "minCoins": 1000,
-   "note": "100 coins = ₹1.Paid within 48 hours.",
+   "note": "1000 coins = ₹100 /1$ .Paid within 48 hours.",
    "disabled": false
   },
   {
    "method": "PayPal",
    "minCoins": 1000,
    "disabled": false,
-   "note": "100 coins = ₹1.Paid within 48 hours."
+   "note": "1000 coins = ₹100/1$ Paid within 48 hours."
   },
   {
    "method": "Payoneer",
@@ -303,7 +323,7 @@
    "btn": "Rate us now 😉",
    "link": "https://play.google.com/store/apps/details?id=com.paisajeeto.app",
    "img": "",
-   "on": false
+   "on": true
   }
  ],
  "supportEmail": "paisajeeto3@gmail.com",
@@ -332,7 +352,7 @@
   "coinsPerRupee": 100,
   "dailyBonusCoins": 25,
   "dailyCoinLimit": 0,
-  "inrPerUsd": 83
+  "inrPerUsd": 100
  },
  "wheel": {
   "extraSpinPerAd": false,
@@ -411,7 +431,6 @@
    "EG",
    "FJ",
    "GE",
-   "ID",
    "IR",
    "IQ",
    "KZ",
@@ -433,7 +452,6 @@
    "ZA",
    "LK",
    "SR",
-   "TW",
    "TZ",
    "TH",
    "TT",
@@ -685,7 +703,7 @@
    },
    {
     "id": "sponsor",
-    "visible": false,
+    "visible": true,
     "order": 7
    },
    {
@@ -700,7 +718,7 @@
    },
    {
     "id": "rateUs",
-    "visible": false,
+    "visible": true,
     "order": 10
    },
    {
@@ -728,11 +746,11 @@
   "url": ""
  },
  "update": {
-  "latestVersionCode": 4,
+  "latestVersionCode": 34,
   "force": false,
   "title": "Update available",
-  "text": "A new version of PaisaJeeto is ready.",
-  "url": ""
+  "text": "A new version of PaisaJeeto is ready — Retry Keys, extra spins, Challenge 2x coins and 19 languages!",
+  "url": "https://play.google.com/store/apps/details?id=com.paisajeeto.app"
  },
  "mediation": {
   "meta": {
