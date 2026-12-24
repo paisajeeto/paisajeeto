@@ -14,7 +14,7 @@
   },
   "minGapSeconds": 35,
   "sessionCap": 15,
-  "network": "unity"
+  "network": "levelplay"
  },
  "appName": "PaisaJeeto",
  "appTagline": "Sab Khelo, Sab Jeeto",
@@ -742,7 +742,7 @@
    "on": false
   },
   "unity": {
-   "on": true,
+   "on": false,
    "gameId": "800554880",
    "interstitialId": "BP_Interstitial_Android",
    "bannerId": "BP_Banner_Android"
