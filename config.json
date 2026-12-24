@@ -295,7 +295,7 @@
    "method": "Payoneer",
    "minCoins": 1000,
    "disabled": false,
-   "note": "100 coins = ₹1. Paid within 48 hours."
+   "note": "1000 coins = ₹100 /1$. Paid within 48 hours."
   }
  ],
  "referral": {
@@ -349,7 +349,7 @@
   "Coins are promotional rewards for playing. They have **no value outside this app**, cannot be bought, and cannot be transferred between accounts."
  ],
  "wallet": {
-  "coinsPerRupee": 100,
+  "coinsPerRupee": 10,
   "dailyBonusCoins": 25,
   "dailyCoinLimit": 0,
   "inrPerUsd": 100
